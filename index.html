@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Class Schedule Organizer</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json">
+
+</head>
+<body>
+  <div class="container">
+    <h1>Class Schedule Organizer</h1>
+
+    <form id="scheduleForm">
+      <input type="text" id="subject" placeholder="Subject" required>
+      <input type="text" id="time" placeholder="Time (e.g., 9:00 AM - 10:00 AM)" required>
+      <input type="text" id="day" placeholder="Day (e.g., Monday)" required>
+      <input type="text" id="room" placeholder="Room (optional)">
+      <button type="submit">Add Class</button>
+    </form>
+
+    <h2>Your Schedule</h2>
+    <div id="scheduleList"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
